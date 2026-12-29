@@ -8,29 +8,29 @@
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme:light)">
-<title>Безопасность — Veil для Windows</title>
+<title>Безопасность — Veil</title>
 <meta name="description" content="В защищённом чате сообщения читают только участники. Сервер получает их в зашифрованном виде.">
 <link rel="canonical" href="https://veilchat.github.io/security.html">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Veil">
-<meta property="og:title" content="Безопасность — Veil для Windows">
+<meta property="og:title" content="Безопасность — Veil">
 <meta property="og:description" content="В защищённом чате сообщения читают только участники. Сервер получает их в зашифрованном виде.">
 <meta property="og:url" content="https://veilchat.github.io/security.html">
 <meta property="og:image" content="https://veilchat.github.io/share.jpg?v=3cd3285adb">
-<meta property="og:image:alt" content="Veil для Windows. Личные чаты без номера. Образец интерфейса в тёмной теме.">
+<meta property="og:image:alt" content="Veil. Личные чаты без номера. Релиз мессенджера — 01.01.27.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Безопасность — Veil для Windows">
+<meta name="twitter:title" content="Безопасность — Veil">
 <meta name="twitter:description" content="В защищённом чате сообщения читают только участники. Сервер получает их в зашифрованном виде.">
 <meta name="twitter:image" content="https://veilchat.github.io/share.jpg?v=3cd3285adb">
-<meta name="twitter:image:alt" content="Veil для Windows. Личные чаты без номера. Образец интерфейса в тёмной теме.">
+<meta name="twitter:image:alt" content="Veil. Личные чаты без номера. Релиз мессенджера — 01.01.27.">
 <link rel="icon" href="assets/brand/v.svg" type="image/svg+xml">
 <link rel="preload" href="assets/brand/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/brand/latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=865e6d562c">
-<script defer src="ui.js?v=c2ee26acec"></script>
+<link rel="stylesheet" href="style.css?v=262e0bf916">
+<script src="ui.js?v=245a39a6b5"></script>
 </head>
 <body id="top" class="document">
 <svg aria-hidden="true" focusable="false" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -59,11 +59,11 @@
 <a class="skip" href="#ru">К содержанию</a>
 <header class="wrap bar">
     <a class="brand" href="/" aria-label="Veil, на главную"><img src="assets/brand/veil.svg" width="87" height="40" alt="Veil"></a>
-    <nav aria-label="Основная навигация" class="links"><a class="link" href="/#features">Возможности</a><a class="link" href="security.html">Безопасность</a><a class="link" href="privacy.html">Конфиденциальность</a></nav>
+    <nav aria-label="Основная навигация" class="links"><a class="link" href="/#features">Возможности</a><a class="link" aria-current="page" href="security.html">Безопасность</a><a class="link" href="privacy.html">Конфиденциальность</a></nav>
     <div class="switches">
       <button class="circle change" type="button" aria-label="Переключить тему" hidden><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-sun"/></svg><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-moon"/></svg></button>
       <details class="compact"><summary class="circle" aria-label="Навигация"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><use href="#icon-menu"/></svg><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><use href="#icon-close"/></svg></summary>
-        <nav class="glass" aria-label="Разделы сайта"><a class="link" href="/#features">Возможности</a><a class="link" href="security.html">Безопасность</a><a class="link" href="privacy.html">Конфиденциальность</a></nav>
+        <nav class="glass" aria-label="Разделы сайта"><a class="link" href="/#features">Возможности</a><a class="link" aria-current="page" href="security.html">Безопасность</a><a class="link" href="privacy.html">Конфиденциальность</a></nav>
       </details>
     </div>
   </header>
@@ -83,7 +83,7 @@
 <div class="trustPoint"><h2>Восстановление защиты</h2><p>Если посторонний потеряет доступ к устройству, новый обмен ключами поможет снова защитить дальнейшую переписку.</p></div>
 <div class="trustPoint"><h2>Защита пароля</h2><p>Veil проверяет пароль так, чтобы подбор множества вариантов требовал много времени и памяти.</p></div>
 <div class="trustPoint"><h2>Зашифрованное хранилище</h2><p>Если включить защищённое хранение истории, для чтения сохранённых чатов понадобится пароль.</p></div>
-    
+
   </section>
   <section id="en" lang="en" aria-labelledby="headingEn">
     <h2 id="headingEn" lang="en">Security</h2>
@@ -99,7 +99,7 @@
 <div class="trustPoint"><h3>Restoring protection</h3><p>Once an intruder loses access to your device, a fresh key exchange will help protect your future messages.</p></div>
 <div class="trustPoint"><h3>Password protection</h3><p>Veil processes passwords in a way that makes guessing many possible passwords costly in time and memory.</p></div>
 <div class="trustPoint"><h3>Encrypted storage</h3><p>When protected history is enabled, opening your saved chats requires a password.</p></div>
-    
+
   </section>
 </main>
 <footer class="wrap footer">
