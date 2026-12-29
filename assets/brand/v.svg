@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 121 108" role="img" aria-labelledby="vd-title">
+ <title id="vd-title">Veil</title>
+ <defs>
+  <linearGradient id="vd-body" gradientUnits="userSpaceOnUse" x1="113" y1="1" x2="118" y2="107"><stop offset="0%" stop-color="#fcfeff"/><stop offset="9%" stop-color="#ebf8ff"/><stop offset="18%" stop-color="#c0daef"/><stop offset="32%" stop-color="#99b9d8"/><stop offset="48%" stop-color="#577394"/><stop offset="61%" stop-color="#344c68"/><stop offset="70%" stop-color="#4e6987"/><stop offset="84%" stop-color="#95b2cc"/><stop offset="100%" stop-color="#e7f6ff"/></linearGradient>
+  <linearGradient id="vd-rim" x1="0" y1="0" x2="0.88" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="19%" stop-color="#abc4e3"/><stop offset="32%" stop-color="#f1faff"/><stop offset="51%" stop-color="#6991b5"/><stop offset="73%" stop-color="#cae8ff"/><stop offset="87%" stop-color="#7696b6"/><stop offset="100%" stop-color="#f7fcff"/></linearGradient>
+  <linearGradient id="vd-facet" x1="0" y1="0" x2="0.98" y2="0.3"><stop offset="0%" stop-color="#f0f8ff"/><stop offset="20%" stop-color="#dceffd"/><stop offset="54%" stop-color="#6983a9"/><stop offset="74%" stop-color="#fff"/><stop offset="89%" stop-color="#98b4d2"/><stop offset="100%" stop-color="#d7f0ff"/></linearGradient>
+  <linearGradient id="vd-edge" x1="0" y1="0" x2=".1" y2="1"><stop offset="0%" stop-color="#feffff"/><stop offset="18%" stop-color="#f2fcff"/><stop offset="52%" stop-color="#8eacc7"/><stop offset="68%" stop-color="#456586"/><stop offset="100%" stop-color="#ffffff"/></linearGradient>
+  <radialGradient id="vd-shine" cx="30%" cy="17%" r="90%"><stop stop-color="#fff"/><stop offset=".47" stop-color="#dfefff"/><stop offset=".9" stop-color="#6387b1"/><stop offset="1" stop-color="#ecf8ff"/></radialGradient>
+  <path id="vd-shape" d="M2 5H25L61 77L97 5H119L64.8 104H57.2Z" fill-rule="evenodd" clip-rule="evenodd"/>
+  <clipPath id="vd-inside"><use href="#vd-shape" clip-rule="evenodd"/></clipPath>
+ </defs>
+ <use href="#vd-shape" fill="url(#vd-body)" stroke="#7390ac" stroke-width="1.7" stroke-linejoin="round"/>
+ <g clip-path="url(#vd-inside)">
+  <path d="M1 4L9.5 9.5L61 100L58 105Z M120 4L111 9L61 100L66 104Z" fill="url(#vd-rim)"/>
+  <path d="M25 5L21.8 9L60.8 85L97 5L61 76Z" fill="url(#vd-facet)" opacity=".82"/>
+  <path d="M2 5L25 5L21 10L10 10Z M97 5L119 5L111 10L100 10Z" fill="#fff" opacity=".8"/>
+  <path d="M0 5H237V23C187 5 64 49 -6 33Z" fill="#effaff" opacity=".18"/>
+  <path d="M-5 76Q45 57 115 67T237 48V73Q202 96 129 78T-5 95Z" fill="#061831" opacity=".14"/>
+  
+  <use href="#vd-shape" fill="none" stroke="url(#vd-facet)" stroke-width="7.5" opacity=".52" stroke-linejoin="round"/>
+  <use href="#vd-shape" fill="none" stroke="#1b3555" stroke-width="5" opacity=".28" stroke-linejoin="round"/>
+  <use href="#vd-shape" fill="none" stroke="url(#vd-rim)" stroke-width="3.3" opacity=".96" stroke-linejoin="round"/>
+  <use href="#vd-shape" fill="none" stroke="#eaf6ff" stroke-width="1.65" opacity=".95" stroke-linejoin="round"/>
+  <path d="M9 10L60.6 100L112.8 8M23 8L61 83L99 8" stroke="url(#vd-edge)" fill="none" stroke-width="1.05" opacity=".96"/>
+  
+ </g>
+</svg>

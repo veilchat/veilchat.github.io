@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 235 108" role="img" aria-labelledby="veil-title">
+ <title id="veil-title">Veil</title>
+ <defs>
+  <linearGradient id="veil-body" gradientUnits="userSpaceOnUse" x1="113" y1="1" x2="118" y2="107"><stop offset="0%" stop-color="#fcfeff"/><stop offset="9%" stop-color="#ebf8ff"/><stop offset="18%" stop-color="#c0daef"/><stop offset="32%" stop-color="#99b9d8"/><stop offset="48%" stop-color="#577394"/><stop offset="61%" stop-color="#344c68"/><stop offset="70%" stop-color="#4e6987"/><stop offset="84%" stop-color="#95b2cc"/><stop offset="100%" stop-color="#e7f6ff"/></linearGradient>
+  <linearGradient id="veil-rim" x1="0" y1="0" x2="0.88" y2="1"><stop offset="0%" stop-color="#ffffff"/><stop offset="19%" stop-color="#abc4e3"/><stop offset="32%" stop-color="#f1faff"/><stop offset="51%" stop-color="#6991b5"/><stop offset="73%" stop-color="#cae8ff"/><stop offset="87%" stop-color="#7696b6"/><stop offset="100%" stop-color="#f7fcff"/></linearGradient>
+  <linearGradient id="veil-facet" x1="0" y1="0" x2="0.98" y2="0.3"><stop offset="0%" stop-color="#f0f8ff"/><stop offset="20%" stop-color="#dceffd"/><stop offset="54%" stop-color="#6983a9"/><stop offset="74%" stop-color="#fff"/><stop offset="89%" stop-color="#98b4d2"/><stop offset="100%" stop-color="#d7f0ff"/></linearGradient>
+  <linearGradient id="veil-edge" x1="0" y1="0" x2=".1" y2="1"><stop offset="0%" stop-color="#feffff"/><stop offset="18%" stop-color="#f2fcff"/><stop offset="52%" stop-color="#8eacc7"/><stop offset="68%" stop-color="#456586"/><stop offset="100%" stop-color="#ffffff"/></linearGradient>
+  <radialGradient id="veil-shine" cx="30%" cy="17%" r="90%"><stop stop-color="#fff"/><stop offset=".47" stop-color="#dfefff"/><stop offset=".9" stop-color="#6387b1"/><stop offset="1" stop-color="#ecf8ff"/></radialGradient>
+  <path id="veil-shape" d="M2 5H25L61 77L97 5H119L64.8 104H57.2ZM174 73.4H116.5C118.1 85.6 127.4 92.4 139.3 92.4C148.2 92.4 155.5 89.2 161.5 83.3L171.5 93.3C162.5 102.1 151.7 106.3 138.9 106.3C115.2 106.3 99.3 90.7 99.3 68.3C99.3 46.5 115 30.7 137.2 30.7C159.8 30.7 174.2 46.5 174.2 68.8Q174.2 71.2 174 73.4ZM116.8 61.5H157.1C155.8 50.4 148.2 44.2 137.4 44.2C126.7 44.2 119.2 50.1 116.8 61.5ZM184.8 32.5H201.3V104H184.8ZM183 14A10 10 0 1 1 203 14A10 10 0 1 1 183 14ZM215.8 3H232.5V104H215.8Z" fill-rule="evenodd" clip-rule="evenodd"/>
+  <clipPath id="veil-inside"><use href="#veil-shape" clip-rule="evenodd"/></clipPath>
+ </defs>
+ <use href="#veil-shape" fill="url(#veil-body)" stroke="#7390ac" stroke-width="1.7" stroke-linejoin="round"/>
+ <g clip-path="url(#veil-inside)">
+  <path d="M1 4L9.5 9.5L61 100L58 105Z M120 4L111 9L61 100L66 104Z" fill="url(#veil-rim)"/>
+  <path d="M25 5L21.8 9L60.8 85L97 5L61 76Z" fill="url(#veil-facet)" opacity=".82"/>
+  <path d="M2 5L25 5L21 10L10 10Z M97 5L119 5L111 10L100 10Z" fill="#fff" opacity=".8"/>
+  <path d="M0 5H237V23C187 5 64 49 -6 33Z" fill="#effaff" opacity=".18"/>
+  <path d="M-5 76Q45 57 115 67T237 48V73Q202 96 129 78T-5 95Z" fill="#061831" opacity=".14"/>
+  <path d="M187 35H190V101H187ZM218 5H221V102H218Z" fill="#f3faff" opacity=".36"/>
+  <path d="M196 33H201V104H196ZM227 3H232V104H227Z" fill="#071d3c" opacity=".22"/>
+  <path d="M188 39L197 43L201 86L191 76Z M216 6L230 10L229 79L218 42Z" fill="#eaf7ff" opacity=".13"/>
+  <circle cx="193" cy="14" r="10.1" fill="url(#veil-shine)"/>
+  <use href="#veil-shape" fill="none" stroke="url(#veil-facet)" stroke-width="7.5" opacity=".52" stroke-linejoin="round"/>
+  <use href="#veil-shape" fill="none" stroke="#1b3555" stroke-width="5" opacity=".28" stroke-linejoin="round"/>
+  <use href="#veil-shape" fill="none" stroke="url(#veil-rim)" stroke-width="3.3" opacity=".96" stroke-linejoin="round"/>
+  <use href="#veil-shape" fill="none" stroke="#eaf6ff" stroke-width="1.65" opacity=".95" stroke-linejoin="round"/>
+  <path d="M9 10L60.6 100L112.8 8M23 8L61 83L99 8" stroke="url(#veil-edge)" fill="none" stroke-width="1.05" opacity=".96"/>
+  <path d="M103 68C103 47 118 34 137.3 34Q155 34 165 49 M112 72C114 94 138 103 162.5 88 M112.8 64H159M188.2 35V101M219 6V100" fill="none" stroke="url(#veil-edge)" stroke-width="1.05"/>
+  <path d="M188 11Q192 6 197 9M199 38V71M230.2 9V100M166 67H119" stroke="#f9feff" stroke-width="1.2" fill="none" opacity=".64"/>
+ </g>
+</svg>
