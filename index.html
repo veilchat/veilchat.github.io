@@ -2,35 +2,35 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#000000" media="(prefers-color-scheme:dark)">
 <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme:light)">
-<title>Скачать Veil для Windows x64 — личные чаты без номера</title>
-<meta name="description" content="Скачайте раннюю сборку Veil 0.20.0 для Windows x64. Попробуйте локальный профиль, оформление и примеры чатов. Отправка через интернет пока недоступна.">
+<title>Veil — личные чаты без номера</title>
+<meta name="description" content="Находите друг друга по ID или QR-коду. Делитесь фото и голосовыми сообщениями. Релиз мессенджера — 01.01.27.">
 <link rel="canonical" href="https://veilchat.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ru_RU">
 <meta property="og:site_name" content="Veil">
-<meta property="og:title" content="Скачать Veil для Windows x64 — личные чаты без номера">
-<meta property="og:description" content="Скачайте раннюю сборку Veil 0.20.0 для Windows x64. Попробуйте локальный профиль, оформление и примеры чатов. Отправка через интернет пока недоступна.">
+<meta property="og:title" content="Veil — личные чаты без номера">
+<meta property="og:description" content="Находите друг друга по ID или QR-коду. Делитесь фото и голосовыми сообщениями. Релиз мессенджера — 01.01.27.">
 <meta property="og:url" content="https://veilchat.github.io/">
-<meta property="og:image" content="https://veilchat.github.io/share.jpg">
+<meta property="og:image" content="https://veilchat.github.io/share.jpg?v=3cd3285adb">
 <meta property="og:image:alt" content="Veil для Windows. Личные чаты без номера. Образец интерфейса в тёмной теме.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Скачать Veil для Windows x64 — личные чаты без номера">
-<meta name="twitter:description" content="Скачайте раннюю сборку Veil 0.20.0 для Windows x64. Попробуйте локальный профиль, оформление и примеры чатов. Отправка через интернет пока недоступна.">
-<meta name="twitter:image" content="https://veilchat.github.io/share.jpg">
+<meta name="twitter:title" content="Veil — личные чаты без номера">
+<meta name="twitter:description" content="Находите друг друга по ID или QR-коду. Делитесь фото и голосовыми сообщениями. Релиз мессенджера — 01.01.27.">
+<meta name="twitter:image" content="https://veilchat.github.io/share.jpg?v=3cd3285adb">
 <meta name="twitter:image:alt" content="Veil для Windows. Личные чаты без номера. Образец интерфейса в тёмной теме.">
 <link rel="icon" href="assets/brand/v.svg" type="image/svg+xml">
 <link rel="preload" href="assets/brand/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/brand/latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css">
-<script defer src="ui.js"></script>
+<link rel="stylesheet" href="style.css?v=865e6d562c">
+<script defer src="ui.js?v=c2ee26acec"></script>
 </head>
 <body id="top">
 <svg aria-hidden="true" focusable="false" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -46,9 +46,6 @@
   </symbol>
 <symbol id="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="m5.75 5.75 12.5 12.5m0-12.5-12.5 12.5"/>
-  </symbol>
-<symbol id="icon-download" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M12 2.75V15m-4.5-4.5L12 15l4.5-4.5M3 14.25V17a3.5 3.5 0 0 0 3.5 3.5h11A3.5 3.5 0 0 0 21 17v-2.75"/>
   </symbol>
 <symbol id="icon-message" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
     <path d="M8 3.5h8c3.5 0 5.5 2 5.5 5.5v4c0 3.5-2 5.5-5.5 5.5h-5.8l-5.7 3 .65-3.68C3.43 16.97 2.5 15.3 2.5 13V9c0-3.5 2-5.5 5.5-5.5Z"/>
@@ -78,64 +75,63 @@
     <rect x="4" y="9.75" width="16" height="11.5" rx="3.5"/>
     <path d="M7.25 9.75v-2.5a4.75 4.75 0 1 1 9.5 0v2.5M12 14v3"/>
   </symbol>
-<symbol id="icon-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-    <path d="M5.5 9 12 15.5 18.5 9"/>
-  </symbol>
 </svg>
-<a class="skip" href="#download">К установщику</a>
+<a class="skip" href="#features">К возможностям Veil</a>
 <main>
 <section class="hero" aria-labelledby="mainTitle">
   <div class="art" aria-hidden="true"></div>
   <header class="wrap bar">
     <a class="brand" href="#top" aria-label="Veil, на главную"><img src="assets/brand/veil.svg" width="87" height="40" alt="Veil"></a>
-    <nav aria-label="Основная навигация" class="links"><a class="link" href="#features">Возможности</a><a class="link" href="#privacy">Приватность</a><a class="link" href="#download">Скачать Veil</a><a class="link" href="#start">Как начать</a></nav>
+    <nav aria-label="Основная навигация" class="links"><a class="link" href="#features">Возможности</a><a class="link" href="security.html">Безопасность</a><a class="link" href="privacy.html">Конфиденциальность</a></nav>
     <div class="switches">
       <button class="circle change" type="button" aria-label="Переключить тему" hidden><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-sun"/></svg><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-moon"/></svg></button>
       <details class="compact"><summary class="circle" aria-label="Навигация"><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><use href="#icon-menu"/></svg><svg aria-hidden="true" focusable="false" width="24" height="24" viewBox="0 0 24 24"><use href="#icon-close"/></svg></summary>
-        <nav class="glass" aria-label="Разделы сайта"><a class="link" href="#features">Возможности</a><a class="link" href="#privacy">Приватность</a><a class="link" href="#download">Скачать Veil</a><a class="link" href="#start">Как начать</a></nav>
+        <nav class="glass" aria-label="Разделы сайта"><a class="link" href="#features">Возможности</a><a class="link" href="security.html">Безопасность</a><a class="link" href="privacy.html">Конфиденциальность</a></nav>
       </details>
     </div>
   </header>
   <div class="wrap heroStage grid">
     <div class="heroCopy glass">
       <h1 id="mainTitle">Личные чаты<br>без номера.</h1>
-      <p>Ранняя сборка Veil для Windows. Попробуйте чаты без отправки сообщений через интернет.</p>
-      <div class="actions"><a class="primary" href="https://github.com/henK4-4/veil/releases/download/v0.20.0/Veil-Setup-0.20.0-x64.exe" download="Veil-Setup-0.20.0-x64.exe" aria-label="Скачать Veil для Windows x64, 133,0 МБ"><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-download"/></svg>Скачать Veil</a></div>
-      <p class="available">Windows x64<span>·</span>133,0 МБ<span>·</span>Без подписи</p>
+      <p>Находите друг друга по ID или QR-коду. Делитесь фото и голосовыми сообщениями.</p>
+      <div class="launch">
+        <svg aria-hidden="true" focusable="false" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7.75 2.75v4.5M16.25 2.75v4.5M3 10.5h18"/><circle cx="8" cy="15.7" r="1" fill="currentColor"/></svg>
+        <span>Релиз мессенджера — <time datetime="2027-01-01" aria-label="1 января 2027 года">01.01.27</time></span>
+      </div>
 
     </div>
     <figure class="phone">
-      <img class="night" width="422" height="878" fetchpriority="high" src="assets/device/phone-dark.svg" alt="Макет тёмной темы Veil на телефоне. В чате «Север» фотография северного сияния и голосовое сообщение.">
-      <img class="day" width="422" height="878" src="assets/device/phone-light.svg" alt="Макет светлой темы Veil на телефоне. В чате «Север» фотография северного сияния и голосовое сообщение.">
+      <img class="night" width="422" height="878" fetchpriority="high" src="assets/device/phone-dark.svg?v=ae30af8832" alt="Макет тёмной темы Veil на телефоне. В чате «Север» фотография северного сияния и голосовое сообщение.">
+      <img class="day" width="422" height="878" src="assets/device/phone-light.svg?v=12633c9acc" alt="Макет светлой темы Veil на телефоне. В чате «Север» фотография северного сияния и голосовое сообщение.">
     </figure>
   </div>
 </section>
 <section class="wrap part features" id="features" aria-labelledby="feat">
-  <h2 id="feat" data-rise>Что можно попробовать</h2>
+  <h2 id="feat" data-rise>Возможности Veil</h2>
   <div class="feature-grid">
     <article class="glass card lift" data-rise>
       <div class="sample" aria-hidden="true"><span class="talk">Ты на связи?</span><span class="talk reply">Да, я здесь.</span></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-message"/></svg></div>
-      <h3>Примеры чатов</h3>
-      <p>Найдите «Север» или «Луну» в списке чатов. Откройте диалог и посмотрите, как выглядит переписка.</p>
+      <h3>Личные чаты</h3>
+      <p>Пишите, отправляйте фотографии и записывайте голосовые сообщения прямо в чате.</p>
     </article>
     <article class="glass card lift" data-rise>
       <div class="sample s1" aria-hidden="true"><img loading="lazy" decoding="async" width="168" height="110" src="assets/brand/aurora.jpg" alt=""></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-image"/></svg></div>
       <h3>Обои для чата</h3>
-      <p>Выберите северное сияние, снег или стекло. Перед применением вы увидите, как на этом фоне смотрятся сообщения.</p>
+      <p>Попробуйте северное сияние, снег или стекло. Сразу увидите, как выглядит чат с новыми обоями.</p>
     </article>
     <article class="glass card lift" data-rise>
       <div class="sample" aria-hidden="true"><div class="query themes"><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-sun"/></svg><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-moon"/></svg><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-monitor"/></svg></div></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-moon"/></svg></div>
       <h3>Светлая и тёмная темы</h3>
-      <p>Переключайте тему вручную или выберите «Системная», чтобы Veil следовал настройкам Windows.</p>
+      <p>Выберите тему сами или позвольте Veil менять её вместе с темой устройства.</p>
     </article>
     <article class="glass card lift" data-rise>
-      <div class="sample" aria-hidden="true"><div class="query"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-user"/></svg>@sever32</div></div>
+      <div class="sample" aria-hidden="true"><div class="query"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-user"/></svg>@sever</div></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-user"/></svg></div>
       <h3>Профиль без номера</h3>
-      <p>Придумайте свой ID из 4–9 латинских букв и цифр. Он сохранится на этом компьютере. Телефон и почта не нужны.</p>
+      <p>Выберите ID из 4–9 латинских букв и цифр. Номер телефона и почта не нужны.</p>
     </article>
   </div>
 </section>
@@ -153,41 +149,12 @@
     <a class="detailLink" href="privacy.html">Кто видит ваши данные <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-arrow-right"/></svg></a>
   </article>
 </section>
-<section class="wrap part install" id="download" aria-labelledby="plat" tabindex="-1">
-  <h2 id="plat" data-rise>Скачать Veil</h2>
-  <article class="glass panel desktop" data-rise>
-    <div class="releaseGrid">
-      <div>
-        <h3><svg aria-hidden="true" focusable="false" width="32" height="32" viewBox="0 0 24 24"><use href="#icon-monitor"/></svg>Windows x64</h3>
-        <p>Версия 0.20.0 <span>·</span> EXE <span>·</span> 133,0 МБ</p>
-      </div>
-      <a class="primary" href="https://github.com/henK4-4/veil/releases/download/v0.20.0/Veil-Setup-0.20.0-x64.exe" download="Veil-Setup-0.20.0-x64.exe" aria-label="Скачать Veil для Windows x64, 133,0 МБ"><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-download"/></svg>Скачать Veil</a>
-    </div>
-    <p class="notice">После запуска файла Veil установится автоматически для текущего пользователя. Установщик без цифровой подписи, поэтому Windows SmartScreen может показать предупреждение. Установка на компьютере с Windows пока не проверена.</p>
-    <details class="hint">
-      <summary>Как проверить файл <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-chevron-down"/></svg></summary>
-      <p>Откройте PowerShell в папке со скачанным файлом и выполните команду</p>
-      <code class="check">Get-FileHash .\Veil-Setup-0.20.0-x64.exe -Algorithm SHA256</code>
-      <p>Сравните значение в столбце Hash с контрольной суммой SHA-256 ниже. Регистр букв не важен. Если значения отличаются, не запускайте файл.</p>
-      <code class="check">AE8B385CFD769265AEAB31CDD5741C920B0A548E3BD582C578DEA92CFFD278DE</code>
-      <p>Размер файла — 133 005 296 байт. Совпадение суммы подтверждает целостность файла. Проверить издателя с её помощью нельзя.</p>
-    </details>
-  </article>
-</section>
-<section class="wrap part start" id="start" aria-labelledby="first">
-  <h2 id="first" data-rise>Как начать</h2>
-  <ol class="steps">
-    <li data-rise><div class="step"><span>01</span><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24"><use href="#icon-download"/></svg></div><h3>Скачайте файл</h3><p>Нажмите «Скачать Veil» и дождитесь завершения загрузки в браузере.</p></li>
-    <li data-rise><div class="step"><span>02</span><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24"><use href="#icon-monitor"/></svg></div><h3>Откройте установщик</h3><p>Запустите скачанный файл .exe. Выбирать папку и настраивать установку не нужно.</p></li>
-    <li data-rise><div class="step"><span>03</span><svg aria-hidden="true" focusable="false" width="28" height="28" viewBox="0 0 24 24"><use href="#icon-user"/></svg></div><h3>Выберите ID</h3><p>Следуйте подсказкам при первом запуске. Когда откроется список чатов, выберите «Север».</p></li>
-  </ol>
-</section>
 
 </main>
 <footer class="wrap footer">
   <a class="mini" href="#top" aria-label="Veil, на главную"><img src="assets/brand/veil.svg" width="87" height="40" alt="Veil"></a>
   <nav aria-label="Сведения о Veil"><a class="link" href="terms.html">Условия использования</a><a class="link" href="privacy.html">Конфиденциальность</a><a class="link" href="security.html">Безопасность</a></nav>
-  <div class="copyright"><small>© 2026 Veil</small><small>Ранняя сборка</small></div>
+  <div class="copyright"><small>© 2026 Veil</small></div>
 </footer>
 </body>
 </html>
