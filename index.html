@@ -17,20 +17,20 @@
 <meta property="og:title" content="Veil — личные чаты без номера">
 <meta property="og:description" content="Находите друг друга по ID или QR-коду. Делитесь фото и голосовыми сообщениями. Релиз мессенджера — 01.01.27.">
 <meta property="og:url" content="https://veilchat.github.io/">
-<meta property="og:image" content="https://veilchat.github.io/share.jpg?v=3cd3285adb">
+<meta property="og:image" content="https://veilchat.github.io/share.jpg?v=38652113a7">
 <meta property="og:image:alt" content="Veil. Личные чаты без номера. Релиз мессенджера — 01.01.27.">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Veil — личные чаты без номера">
 <meta name="twitter:description" content="Находите друг друга по ID или QR-коду. Делитесь фото и голосовыми сообщениями. Релиз мессенджера — 01.01.27.">
-<meta name="twitter:image" content="https://veilchat.github.io/share.jpg?v=3cd3285adb">
+<meta name="twitter:image" content="https://veilchat.github.io/share.jpg?v=38652113a7">
 <meta name="twitter:image:alt" content="Veil. Личные чаты без номера. Релиз мессенджера — 01.01.27.">
 <link rel="icon" href="assets/brand/v.svg" type="image/svg+xml">
 <link rel="preload" href="assets/brand/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/brand/latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=262e0bf916">
-<script src="ui.js?v=245a39a6b5"></script>
+<link rel="stylesheet" href="style.css?v=4bc48d3f2c">
+<script src="ui.js?v=f4d45ed6e8"></script>
 </head>
 <body id="top">
 <svg aria-hidden="true" focusable="false" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -91,8 +91,8 @@
     </div>
   </header>
   <div class="wrap heroStage grid">
-    <div class="heroCopy glass">
-      <h1 id="mainTitle">Личные чаты<br>без номера.</h1>
+    <div class="heroCopy">
+      <h1 id="mainTitle">Личные чаты<br><span>без номера.</span></h1>
       <p>Находите друг друга по ID или QR‑коду. Делитесь фото и голосовыми сообщениями.</p>
       <div class="launch">
         <svg aria-hidden="true" focusable="false" width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="4"/><path d="M7.75 2.75v4.5M16.25 2.75v4.5M3 10.5h18"/><circle cx="8" cy="15.7" r="1" fill="currentColor"/></svg>
@@ -109,43 +109,51 @@
 <section class="wrap part features" id="features" aria-labelledby="feat">
   <h2 id="feat" data-rise>Возможности Veil</h2>
   <div class="feature-grid">
-    <article class="glass card lift" data-rise>
+    <article class="card" data-rise>
       <div class="sample" aria-hidden="true"><span class="talk">Ты на связи?</span><span class="talk reply">Да, я здесь.</span></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-message"/></svg></div>
       <h3>Личные чаты</h3>
-      <p>Пишите, отправляйте фотографии и записывайте голосовые сообщения прямо в чате.</p>
+      <p>Пишите сообщения, делитесь фотографиями и записывайте голосовые прямо в чате.</p>
     </article>
-    <article class="glass card lift" data-rise>
-      <div class="sample s1" aria-hidden="true"><img loading="lazy" decoding="async" width="168" height="110" src="assets/brand/aurora.jpg" alt=""></div>
+    <article class="card scenery" data-rise>
+      <div class="sample s1" aria-hidden="true"><img loading="lazy" decoding="async" width="944" height="2048" src="assets/brand/aurora.jpg" alt=""></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-image"/></svg></div>
       <h3>Обои для чата</h3>
-      <p>Попробуйте северное сияние, снег или стекло. Сразу увидите, как выглядит чат с новыми обоями.</p>
+      <p>Выберите для чата северное сияние, снег или стекло. Посмотрите, как выглядят обои, прежде чем их сохранить.</p>
     </article>
-    <article class="glass card lift" data-rise>
-      <div class="sample" aria-hidden="true"><div class="query themes"><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-sun"/></svg><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-moon"/></svg><svg aria-hidden="true" focusable="false" width="23" height="23" viewBox="0 0 24 24"><use href="#icon-monitor"/></svg></div></div>
+    <article class="card" data-rise>
+      <div class="sample appearance" hidden>
+        <div class="picker" role="radiogroup" aria-label="Тема сайта">
+          <span class="thumb" aria-hidden="true"></span>
+          <label title="Светлая тема"><input type="radio" name="theme" value="light" aria-label="Светлая тема"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-sun"/></svg></label>
+          <label title="Тёмная тема"><input type="radio" name="theme" value="dark" aria-label="Тёмная тема"><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-moon"/></svg></label>
+          <label title="Как на устройстве"><input type="radio" name="theme" value="system" aria-label="Как на устройстве" checked><svg aria-hidden="true" focusable="false" width="22" height="22" viewBox="0 0 24 24"><use href="#icon-monitor"/></svg></label>
+        </div>
+        <span class="modeName" aria-hidden="true"></span>
+      </div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-moon"/></svg></div>
       <h3>Светлая и тёмная темы</h3>
-      <p>Выберите тему сами или позвольте Veil менять её вместе с темой устройства.</p>
+      <p>Переключайте тему вручную или меняйте её вместе с темой устройства.</p>
     </article>
-    <article class="glass card lift" data-rise>
+    <article class="card" data-rise>
       <div class="sample" aria-hidden="true"><div class="query"><svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-user"/></svg>@sever</div></div>
       <div class="pic"><svg aria-hidden="true" focusable="false" width="48" height="48" viewBox="0 0 24 24"><use href="#icon-user"/></svg></div>
       <h3>Профиль без номера</h3>
-      <p>Выберите ID из 4–9 латинских букв и цифр. Номер телефона и почта не нужны.</p>
+      <p>Придумайте ID из 4–9 латинских букв и цифр. Телефон и электронная почта не нужны.</p>
     </article>
   </div>
 </section>
 <section class="wrap part privacy privacyPair" id="privacy" aria-label="Безопасность и конфиденциальность">
-  <article class="glass trustCard" data-rise>
+  <article class="trustCard" data-rise>
     <div class="mark"><svg aria-hidden="true" focusable="false" width="42" height="42" viewBox="0 0 24 24"><use href="#icon-shield"/></svg></div>
     <h2>Безопасность</h2>
     <p>Сквозное шифрование защищает переписку. Если ключ знакомого собеседника изменится, Veil остановит отправку.</p>
     <a class="detailLink" href="security.html">Как защищены сообщения <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-arrow-right"/></svg></a>
   </article>
-  <article class="glass trustCard" data-rise>
+  <article class="trustCard" data-rise>
     <div class="mark"><svg aria-hidden="true" focusable="false" width="42" height="42" viewBox="0 0 24 24"><use href="#icon-lock"/></svg></div>
     <h2>Конфиденциальность</h2>
-    <p>Поделитесь ID или QR‑кодом, сохранив номер телефона в тайне. Вы решаете, показывать ли вашу карточку в поиске.</p>
+    <p>Делитесь ID или QR‑кодом вместо номера телефона. Вы решаете, смогут ли вас найти через поиск.</p>
     <a class="detailLink" href="privacy.html">Кто видит ваши данные <svg aria-hidden="true" focusable="false" width="18" height="18" viewBox="0 0 24 24"><use href="#icon-arrow-right"/></svg></a>
   </article>
 </section>
