@@ -162,3 +162,50 @@
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount,{once:true});
  else mount();
 })();
+// Public announcement on GitHub Pages only. Keep the app, mirrors, offline files and errors out.
+;(() => {
+  const script = document.currentScript;
+  const site = 'https://veilchat.github.io';
+  const page = location.pathname;
+  const id = script?.dataset.websiteId;
+  if (!id || location.origin !== site ||
+      !['/', '/index.html', '/security.html', '/privacy.html', '/terms.html'].includes(page)) return;
+  const blocked = () => navigator.globalPrivacyControl === true ||
+    [navigator.doNotTrack, window.doNotTrack, navigator.msDoNotTrack].some(v => ['yes','1'].includes(String(v)));
+  function start() {
+    if (blocked() || document.visibilityState !== 'visible' || document.prerendering) return;
+    document.removeEventListener('visibilitychange', start);
+    document.removeEventListener('prerenderingchange', start);
+    if (document.querySelector('script[data-domains="veilchat.github.io"]')) return;
+    const tracker = document.createElement('script');
+    tracker.defer = true;
+    tracker.async = true;
+    tracker.referrerPolicy = 'no-referrer';
+    tracker.crossOrigin = 'anonymous';
+    tracker.src = 'https://cloud.umami.is/script.js';
+    Object.assign(tracker.dataset, {
+      websiteId:id, domains:'veilchat.github.io', hostUrl:'https://gateway.umami.is',
+      autoTrack:'false', doNotTrack:'true', fetchCredentials:'omit',
+      excludeSearch:'true', excludeHash:'true', performance:'false', errors:'false'
+    });
+    tracker.addEventListener('load', () => {
+      if (blocked()) return;
+      // Only a page view. Drop referrer paths, hashes, URL parameters, user IDs and custom events.
+      let referrer = '';
+      try {
+        const from = new URL(document.referrer);
+        if (from.origin !== site && ['http:', 'https:'].includes(from.protocol)) referrer = from.origin;
+      } catch {}
+      const path = page === '/index.html' ? '/' : page;
+      window.umami?.track(({website, hostname, language, title}) =>
+        ({website, hostname, language, title, url:site + path, referrer}));
+    }, {once:true});
+    document.head.append(tracker);
+  }
+  if (blocked()) return;
+  window.addEventListener('load', () => {
+    document.addEventListener('visibilitychange', start);
+    document.addEventListener('prerenderingchange', start);
+    start();
+  }, {once:true});
+})();

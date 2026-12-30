@@ -2,7 +2,7 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' https://cloud.umami.is/script.js; style-src 'self'; font-src 'self'; img-src 'self' data:; connect-src 'self' https://gateway.umami.is/api/send; base-uri 'none'; form-action 'none'; object-src 'none'">
 <meta name="referrer" content="no-referrer">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="color-scheme" content="dark light">
@@ -30,7 +30,7 @@
 <link rel="preload" href="assets/brand/cyrillic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/brand/latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="style.css?v=4bc48d3f2c">
-<script src="ui.js?v=f4d45ed6e8"></script>
+<script src="ui.js?v=3ceb17eb5e" data-website-id="f3f0a89a-1301-43db-9201-d2b43039848d"></script>
 </head>
 <body id="top" class="document">
 <svg aria-hidden="true" focusable="false" width="0" height="0" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -82,7 +82,7 @@
 <div class="trustPoint"><h2>Что видит сервер</h2><p>Сервер доставки видит время и объём передачи. Содержание защищённых сообщений остаётся зашифрованным.</p></div>
 <div class="trustPoint"><h2>Два независимых сервера</h2><p>За поиск людей и доставку сообщений будут отвечать разные операторы. Каждому из них будет сложнее узнать, кто с кем общается.</p></div>
 <div class="trustPoint"><h2>Подключение через Tor</h2><p>Через Tor можно будет подключиться к Veil по адресу .onion и скрыть от сервиса свой IP-адрес. При прямом подключении он виден.</p></div>
-<div class="trustPoint"><h2>Посещение сайта</h2><p>Сайт размещён на GitHub Pages. При открытии страницы GitHub получает ваш IP-адрес, время запроса и объём передачи. Сайт запоминает выбранную тему до закрытия вкладки. Рекламных трекеров нет.</p></div>
+<div class="trustPoint"><h2>Посещение сайта</h2><p>GitHub Pages получает IP-адрес, время запроса и объём передачи. Тема сохраняется до закрытия вкладки. Чтобы понять, какие страницы читают и откуда приходят посетители, мы используем Umami Cloud без файлов cookie. Сервис получает IP-адрес при подключении. Мы передаём адрес страницы без параметров, язык браузера и, если он известен, домен источника. При включённом Do Not Track или Global Privacy Control счётчик не загружается.</p></div>
 
   </section>
   <section id="en" lang="en" aria-labelledby="headingEn">
@@ -98,7 +98,7 @@
 <div class="trustPoint"><h3>What the relay sees</h3><p>The relay sees transfer times and sizes. The contents of protected messages stay encrypted.</p></div>
 <div class="trustPoint"><h3>Separate operators</h3><p>Different operators will handle contact search and message delivery. This will make it harder for either one to tell who is talking to whom.</p></div>
 <div class="trustPoint"><h3>Connecting through Tor</h3><p>Connecting to Veil’s future .onion address through Tor will hide your direct IP address from Veil. A direct connection exposes it.</p></div>
-<div class="trustPoint"><h3>Visiting this website</h3><p>This site is hosted on GitHub Pages. GitHub receives your IP address, request time and transfer size. Your theme choice stays in this tab until it is closed. This site uses no advertising trackers.</p></div>
+<div class="trustPoint"><h3>Visiting this website</h3><p>GitHub Pages receives your IP address, request time and transfer size. Your theme choice lasts until you close this tab. We use Umami Cloud without cookies to see which pages people read and where they come from. Umami receives your IP address when you connect. We send the page address without parameters, browser language and referring domain when available. The tracker stays off when Do Not Track or Global Privacy Control is enabled.</p></div>
 
   </section>
 </main>
